@@ -1,0 +1,42 @@
+{
+  "users": [
+    {
+      "id": "9f7d0c63-0d7e-4cf8-90e1-61582fd825de",
+      "nome": "willians",
+      "sobrenome": "lisardo",
+      "email": "willslipknotsp@gmail.com",
+      "registro": "55855485",
+      "endereco": "",
+      "dataCriacao": "1764169192093",
+      "criadoPor": "Fofinho",
+      "setor": "GCTI - Desenvolvimento",
+      "createdAt": "2025-11-26T15:00:11.757Z"
+    },
+    {
+      "id": "8c82b359-eff3-4b11-a3db-36776fdf01dc",
+      "nome": "CanalhoFm",
+      "sobrenome": "Dahora",
+      "email": "canalho@gcti.com.br",
+      "registro": "5585545",
+      "endereco": null,
+      "dataCriacao": null,
+      "criadoPor": null,
+      "setor": "GCTI - desenvolvimentio",
+      "createdAt": "2025-11-26T15:00:51.965Z"
+    },
+    {
+      "id": "91bcba0d-ac8f-46b0-9d3d-44fd1a8ebe0f",
+      "nome": "Negão cachorro",
+      "sobrenome": "auau",
+      "email": "negaoauau@gmail.com",
+      "registro": "69",
+      "endereco": null,
+      "dataCriacao": null,
+      "criadoPor": null,
+      "setor": "Desenvolvimento",
+      "createdAt": "2025-11-26T15:01:48.129Z"
+    }
+  ],
+  "products": [],
+  "posts": []
+}
