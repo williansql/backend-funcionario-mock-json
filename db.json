@@ -35,6 +35,18 @@
       "criadoPor": null,
       "setor": "Desenvolvimento",
       "createdAt": "2025-11-26T15:01:48.129Z"
+    },
+    {
+      "id": "dd695708-8c62-4fad-87de-70cfd9aae5b6",
+      "nome": "leonardo",
+      "sobrenome": "dahora",
+      "email": "soucachorro@gmail.com",
+      "registro": "123456",
+      "endereco": "",
+      "dataCriacao": "1764171895954",
+      "criadoPor": "Fofinho",
+      "setor": "Desenvolvimento de canalhas",
+      "createdAt": "2025-11-26T15:45:21.036Z"
     }
   ],
   "products": [],
